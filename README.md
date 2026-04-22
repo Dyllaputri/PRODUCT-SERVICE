@@ -15,4 +15,8 @@ npm start
 ### 2. API Gateway
 cd api-gateway
 npm install
+<<<<<<< HEAD
 nodemon bin/www
+=======
+nodemon bin/www
+>>>>>>> b10c03b (add service-users)
