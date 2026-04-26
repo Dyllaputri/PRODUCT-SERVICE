@@ -1,11 +1,9 @@
 # Microservices Product System
 
-Project ini adalah implementasi sistem microservices sederhana yang terdiri dari API Gateway, Product Service, User Service, dan Media Service.
+Project ini adalah implementasi sistem microservices sederhana yang terdiri dari API Gateway dan Product Service.
 
 ## Features
 - CRUD Product
-- CRUD User
-- Upload Media
 - API Gateway routing
 
 ## Architecture
